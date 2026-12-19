@@ -6,7 +6,7 @@ A modern mechanical USB reinterpretation of Douglas Engelbart's 1968 five-button
 
 ## Background
 
-In his 1968 *"Mother of All Demos,"* Douglas Engelbart introduced the computer mouse alongside a second, largely forgotten input device: a five-button keyset for typing without ever letting go of the mouse. Rather than prioritizing instant intuitiveness, it relied on learning button combinations — reflecting Engelbart's belief that ease of first use shouldn't be the only measure of interface design:
+In his 1968 *"Mother of All Demos,"* Douglas Engelbart introduced the computer mouse alongside a second, largely forgotten input device: a [five-button keyset](https://de.wikipedia.org/wiki/Akkordtastatur) for typing without ever letting go of the mouse. Rather than prioritizing instant intuitiveness, it relied on learning button combinations — reflecting Engelbart's belief that ease of first use shouldn't be the only measure of interface design:
 
 > *"If ease of use was the only valid criterion, people would stick to tricycles and never try bicycles."*
 
