@@ -44,15 +44,23 @@ Press any combination of the **5 chord keys (`B1`–`B5`)** and release them to 
 
 ## Quick Build & Setup Guide
 
-### 1. 3D Print the Enclosure
+### Parts Needed
+- **1× Arduino Pro Micro** (ATmega32U4) — the enclosure is designed specifically for this board
+- **7× Standard mechanical switches** (fit directly into the 3D-printed case: 5 chord keys + 2 action buttons)
+- **6× Magnets (5 × 3 mm)** — press-fit into the case and lid to hold them together
+- **1× RGB LED** (+ current-limiting resistors)
+
+### 1. 3D Print & Assemble the Enclosure
 Print the case files from [`Printing Files/`](Printing%20Files/):
-- `keypad.stl` — main body
+- `keypad.stl` — main body (fits standard mechanical switches and the Arduino Pro Micro)
 - `deckel2.3mf` — cover/lid
 
-### 2. Wire the Hardware
-Designed for a native-USB Arduino board (e.g. **Arduino Pro Micro / ATmega32U4**). All buttons connect between their pin and `GND` (internal pull-ups enabled):
+Press-fit the **6× 5 × 3 mm magnets** into the designated slots in the case and lid (watch the polarity so the lid snaps cleanly onto the body).
 
-| Component | Arduino Pin |
+### 2. Wire the Hardware
+All buttons connect between their pin and `GND` (internal pull-ups are enabled in code):
+
+| Component | Arduino Pro Micro Pin |
 | :--- | :--- |
 | Chord keys `B1` / `B2` / `B3` / `B4` / `B5` | `3` / `2` / `6` / `4` / `5` |
 | `Act 1` (Shift / Backspace) | `7` |
@@ -60,8 +68,9 @@ Designed for a native-USB Arduino board (e.g. **Arduino Pro Micro / ATmega32U4**
 | RGB LED (`R` / `G` / `B`) | `15` / `14` / `16` |
 
 ### 3. Flash the Firmware
+The sketch uses the built-in **Arduino `Keyboard` library** (requires a native-USB board like the **Arduino Pro Micro**):
 1. Open [`ChordBoard-Arduino/ChordBoard-Arduino.ino`](ChordBoard-Arduino/ChordBoard-Arduino.ino) in the Arduino IDE.
-2. Select your ATmega32U4 board (e.g. **Arduino Leonardo** or **SparkFun Pro Micro**) and port.
+2. Select **Arduino Leonardo** or **SparkFun Pro Micro** and the corresponding port.
 3. Upload the sketch and plug it in — it registers directly as a standard USB keyboard.
 
 > **Note:** The default keymap is configured for a **German (QWERTZ)** OS keyboard layout. If you use a common-anode RGB LED, set `isCommonAnode = true` in the sketch.
