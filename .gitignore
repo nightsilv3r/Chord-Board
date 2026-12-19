@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Arduino
+build/
+*.hex
+*.elf
+*.bin
+*.tmp
+*.bak
